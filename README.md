@@ -1,16 +1,16 @@
-# Android Inspector Pro
-
 <div align="center">
 
 # 🔍 Android Inspector Pro
 
 ### Professional Android Device Diagnostic & Inspection Tool
 
+Repository: `Pixel-Inspector-Pro`. The application is named Android Inspector Pro.
+
 Inspect • Verify • Score • Report
 
 Built with ❤️ by **Mustafa Shah Tech**
 
-[Download Latest Release](https://github.com/mustafa-shah-tech/Pixel-Inspector-Pro/releases/latest)
+[Browse Releases](https://github.com/mustafa-shah-tech/Pixel-Inspector-Pro/releases)
 
 </div>
 
@@ -163,7 +163,7 @@ Future versions: PDF export, JSON export, inspection history database.
 ### Option 1 — Download the prebuilt EXE (recommended)
 
 Grab the latest `.exe` from 
-[Releases](https://github.com/mustafa-shah-tech/Pixel-Inspector-Pro/releases/latest). 
+[Releases](https://github.com/mustafa-shah-tech/Pixel-Inspector-Pro/releases). 
 No Python required.
 
 ### Option 2 — Run from source
